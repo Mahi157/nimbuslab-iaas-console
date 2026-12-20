@@ -1,0 +1,23 @@
+{
+  "name": "nimbuslab-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NimbusLab mini IaaS API — placement, lifecycle, event-log billing, consolidation",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/logic.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  }
+}
